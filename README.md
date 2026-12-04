@@ -1,78 +1,98 @@
-# ✨ GitSkin — Animated GitHub Profile Experience
+## ⚡ Live Git Commit Activity — Animated
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Welcome+to+GitSkin;Customize+Your+GitHub+Profile;Make+Your+Profile+Come+Alive;100%25+Free+%7C+Open+Source" alt="Animated typing banner" />
-</p>
+Experience a futuristic, real-time GitHub activity dashboard inside GitSkin. Watch commits, pushes, branches, and developer activities appear through smooth motion animations.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5" />
-  <img src="https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3" />
-  <img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript" />
-  <img src="https://img.shields.io/badge/FREE-00ff99?style=for-the-badge" />
-</p>
+### 🚀 Features
 
-<p align="center">
-  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" alt="Animated contribution snake" />
-</p>
+- 🔴 Live Git commit activity stream
+- 🟢 Real-time repository updates
+- 👨‍💻 Developer activity tracking
+- 📦 Repository name and branch
+- 📝 Commit messages
+- 🕒 Live timestamps
+- 🔗 Clickable commit SHA and GitHub links
+- 🎭 Animated commit timeline
+- 🔄 Automatic activity refresh
+- 🌌 Premium neon terminal-style interface
+- 📊 Repository activity visualization
+- 🔍 Filter by repository and contributor
 
----
+### 🎬 Advanced Motion Animations
 
-## 🚀 About GitSkin
+- **Live indicator:** Pulsating neon-green dot with a glowing breathing effect.
+- **New commit entrance:** Smooth slide-in from the right with fade and slight scale-up.
+- **Timeline animation:** Animated glowing line connecting commit events.
+- **Commit highlight:** Newly detected commits briefly glow before returning to normal.
+- **Terminal typing:** Commit messages appear with a typewriter effect.
+- **Hover interaction:** Commit cards lift slightly with glowing borders.
+- **Activity pulse:** New activity triggers a subtle expanding ripple.
+- **Loading animation:** Animated skeleton cards while fetching GitHub data.
+- **Number counters:** Smooth counting animation for total commits and contributors.
+- **Live timestamp:** Automatically updates relative time labels.
+- **Scroll animation:** Timeline entries reveal progressively as the user scrolls.
+- **Smooth transitions:** Animated filtering between repositories and contributors.
 
-GitSkin is a modern, animated, and customizable GitHub profile skin designed to transform ordinary developer profiles into beautiful interactive experiences.
+### 💻 Live Activity Interface
 
-Built using pure HTML, CSS, and JavaScript, GitSkin delivers smooth motion effects, elegant transitions, glowing UI elements, and a premium developer aesthetic.
-
-## 🌟 Features
-
-- Typing animation banners
-- Animated contribution snake
-- Glowing gradients and effects
-- Smooth hover interactions
-- Dynamic profile cards
-- Responsive layouts
-- Dark developer theme
-- Lightweight frontend
-- No backend required
-- Free and open source
-
-## 🛠 Tech Stack
-
-- HTML5
-- CSS3
-- JavaScript
-- SVG animations
-- GitHub Pages
-
-## 📦 Installation
-
-```bash
-git clone https://github.com/YOUR_USERNAME/GitSkin.git
-cd GitSkin
+```text
+╭── GITSKIN LIVE ACTIVITY ─────────╮
+│ ● LIVE       ◉ CONNECTED         │
+├──────────────────────────────────┤
+│                                  │
+│ 10:42:18  PUSH                   │
+│ Repository: awesome-project      │
+│ Branch: main                     │
+│ Commit: Updated authentication    │
+│ SHA: a83f2c1                     │
+│                                  │
+│ 10:41:52  COMMIT                 │
+│ Repository: portfolio            │
+│ Branch: development              │
+│ Commit: Improved UI animations   │
+│ SHA: b9271ea                     │
+╰──────────────────────────────────╯
 ```
 
-Open `index.html` in your browser.
+*Illustrative preview. Actual activity must be fetched from GitHub.*
 
-## 🌐 Deployment
+### ⚙️ Integration
 
-Deploy free using GitHub Pages.
+- GitHub REST API
+- GitHub Events API
+- GitHub Webhooks for near-real-time push notifications
+- JavaScript live activity rendering
+- CSS keyframe animations
+- Intersection Observer for scroll reveals
 
-1. Push your repository.
-2. Navigate to Settings → Pages.
-3. Select your main branch.
-4. Save.
-5. Your animated GitSkin website is live.
+### 🎨 UI Design
 
-## 🎯 Vision
+- Dark glassmorphism interface
+- Neon green live indicator
+- Animated glowing timeline
+- Smooth incoming commit transitions
+- Terminal-inspired typography
+- Responsive activity cards
+- Repository avatars and contributor profiles
+- Subtle particle background
+- Neon border and gradient effects
 
-Make every GitHub profile feel like a unique developer portfolio — animated, personalized, beautiful, and completely free.
+### ⚡ Performance & Accessibility
 
----
+- Use CSS transforms and opacity for smooth animations.
+- Avoid unnecessary DOM updates.
+- Pause decorative animations when the section is not visible.
+- Respect `prefers-reduced-motion`.
+- Use efficient API polling and handle rate limits.
+- Show connection, loading, empty and error states.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
-</p>
+### 🔄 Live Activity Behaviour
 
-<p align="center">
-  ⭐ If you like GitSkin, star the repository!
-</p>
+1. Connect to the selected GitHub user.
+2. Fetch public repositories and recent events.
+3. Display commit activity in chronological order.
+4. Periodically check for new events.
+5. Animate newly detected commits into the timeline.
+6. Allow users to filter repositories and contributors.
+7. Open the original commit on GitHub when clicked.
+
+**Goal:** Make GitSkin feel like a live developer command center, where GitHub activity is continuously visualized through beautiful, smooth, futuristic motion animations.

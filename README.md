@@ -42,7 +42,7 @@
 ## 📈 Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=html-proof&bg_color=0d1117&color=00FF99&line=8B5CF6&point=ffffff&area=true&area_color=6366F1&hide_border=true&radius=12&custom_title=Contributions%20%E2%80%94%20last%2031%20days" width="100%" alt="Activity graph" />
+  <img src="https://raw.githubusercontent.com/html-proof/html-proof/output/activity-graph.svg" width="100%" alt="Activity graph" />
 </p>
 
 ## 🐍 Contribution Snake
@@ -58,18 +58,12 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=html-proof&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&border_radius=12" height="170" alt="Stats" />
-  <img src="https://streak-stats.demolab.com?user=html-proof&theme=tokyonight&hide_border=true&border_radius=12&ring=00FF99&fire=8B5CF6&currStreakLabel=00FF99" height="170" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/html-proof/html-proof/output/stats.svg" height="200" alt="Stats" />
+  <img src="https://streak-stats.demolab.com?user=html-proof&theme=tokyonight&hide_border=true&border_radius=12&ring=00FF99&fire=8B5CF6&currStreakLabel=00FF99" height="200" alt="Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=html-proof&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&border_radius=12" height="150" alt="Top languages" />
-</p>
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=html-proof&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="100%" alt="Trophies" />
+  <img src="https://raw.githubusercontent.com/html-proof/html-proof/output/top-langs.svg" width="450" alt="Top languages" />
 </p>
 
 ---

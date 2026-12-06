@@ -1,8 +1,8 @@
-name: Contribution snake
+name: Profile images
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -11,16 +11,24 @@ permissions:
   contents: write
 
 jobs:
-  snake:
+  images:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#00FF99&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+
+      - name: Activity graph, stats and languages
+        run: node .github/scripts/cards.mjs dist
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

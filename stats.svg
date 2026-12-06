@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 200" width="450" height="200">
+<style>
+  .t{ font:600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill:#00FF99 } .lb{ font:400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill:#e6edf3 } .v{ font:700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill:#e6edf3 } .ic{ font:700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif }
+  .row{ opacity:0; animation:in .6s ease-out forwards } @keyframes in{ from{ opacity:0; transform:translateX(-12px) } to{ opacity:1; transform:none } }
+  .ring{ fill:none; stroke:#1f2937; stroke-width:6 } .arc{ fill:none; stroke:url(#r); stroke-width:6; stroke-linecap:round; stroke-dasharray:220; stroke-dashoffset:220; animation:arc 1.8s ease-out .4s forwards; transform:rotate(-90deg); transform-origin:center; transform-box:fill-box }
+  @keyframes arc{ to{ stroke-dashoffset:40 } }
+  @media (prefers-reduced-motion: reduce){ *{ animation:none !important; opacity:1 !important; stroke-dashoffset:0 !important; transform:none !important } }
+</style>
+<defs><linearGradient id="r"><stop offset="0" stop-color="#00FF99"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+<rect x=".5" y=".5" width="449" height="199" rx="12" fill="#0d1117" stroke="#1f2937"/>
+<text x="28" y="38" class="t">Sebastian Thomas's GitHub stats</text>
+<g class="row" style="animation-delay:0.00s"><text x="28" y="70" fill="#00FF99" class="ic">★</text><text x="50" y="70" class="lb">Total stars</text><text x="422" y="70" text-anchor="end" class="v">2</text></g><g class="row" style="animation-delay:0.15s"><text x="28" y="91" fill="#8B5CF6" class="ic">⌥</text><text x="50" y="91" class="lb">Commits (last year)</text><text x="422" y="91" text-anchor="end" class="v">3.7k</text></g><g class="row" style="animation-delay:0.30s"><text x="28" y="112" fill="#6366F1" class="ic">⇄</text><text x="50" y="112" class="lb">Pull requests</text><text x="422" y="112" text-anchor="end" class="v">500</text></g><g class="row" style="animation-delay:0.45s"><text x="28" y="133" fill="#00FF99" class="ic">◎</text><text x="50" y="133" class="lb">Issues</text><text x="422" y="133" text-anchor="end" class="v">0</text></g><g class="row" style="animation-delay:0.60s"><text x="28" y="154" fill="#8B5CF6" class="ic">▣</text><text x="50" y="154" class="lb">Public repos</text><text x="422" y="154" text-anchor="end" class="v">64</text></g><g class="row" style="animation-delay:0.75s"><text x="28" y="175" fill="#6366F1" class="ic">♥</text><text x="50" y="175" class="lb">Followers</text><text x="422" y="175" text-anchor="end" class="v">3</text></g>
+</svg>

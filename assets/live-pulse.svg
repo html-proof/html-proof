@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Live commit radar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#101820"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#00FF99" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00FF99"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="sweep" cx="0" cy="0" r="1">
+      <stop offset="0" stop-color="#00FF99" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#00FF99" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="panel"><rect x="300" y="40" width="570" height="180" rx="12"/></clipPath>
+  </defs>
+
+  <style>
+    .ring   { fill: none; stroke: #00FF99; stroke-opacity: .25; }
+    .wave   { fill: none; stroke: #00FF99; stroke-width: 2; transform-origin: 150px 130px; animation: ping 3s ease-out infinite; }
+    .wave.b { animation-delay: 1s; }
+    .wave.c { animation-delay: 2s; }
+    .arm    { transform-origin: 150px 130px; animation: spin 4s linear infinite; }
+    .blip   { fill: #00FF99; filter: url(#glow); animation: blip 4s linear infinite; opacity: 0; }
+    .blip.p { fill: #8B5CF6; }
+    .live   { animation: blink 1.2s steps(2, start) infinite; }
+    .track  { animation: scroll 6s linear infinite; }
+    .row    { opacity: 0; animation: rise 9s ease-out infinite; }
+    .r2 { animation-delay: 3s; } .r3 { animation-delay: 6s; }
+    .mono   { font: 600 14px 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .label  { font: 700 12px 'Fira Code', ui-monospace, monospace; letter-spacing: 2px; }
+
+    @keyframes ping   { 0% { transform: scale(.15); opacity: .9 } 100% { transform: scale(1); opacity: 0 } }
+    @keyframes spin   { to { transform: rotate(360deg) } }
+    @keyframes blip   { 0%,100% { opacity: 0 } 8% { opacity: 1 } 40% { opacity: 0 } }
+    @keyframes blink  { to { visibility: hidden } }
+    @keyframes scroll { from { transform: translateX(0) } to { transform: translateX(-280px) } }
+    @keyframes rise   { 0% { opacity: 0; transform: translateY(14px) } 6%,30% { opacity: 1; transform: translateY(0) } 36%,100% { opacity: 0; transform: translateY(-10px) } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .wave, .arm, .blip, .live, .track, .row { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <rect width="900" height="260" rx="16" fill="url(#bg)"/>
+
+  <!-- Radar -->
+  <circle class="ring" cx="150" cy="130" r="40"/>
+  <circle class="ring" cx="150" cy="130" r="75"/>
+  <circle class="ring" cx="150" cy="130" r="105"/>
+  <line class="ring" x1="45" y1="130" x2="255" y2="130"/>
+  <line class="ring" x1="150" y1="25" x2="150" y2="235"/>
+  <circle class="wave"   cx="150" cy="130" r="105"/>
+  <circle class="wave b" cx="150" cy="130" r="105"/>
+  <circle class="wave c" cx="150" cy="130" r="105"/>
+  <g class="arm">
+    <path d="M150 130 L255 130 A105 105 0 0 0 224 56 Z" fill="url(#sweep)" transform="translate(150 130) scale(1) translate(-150 -130)"/>
+    <line x1="150" y1="130" x2="255" y2="130" stroke="#00FF99" stroke-width="2" filter="url(#glow)"/>
+  </g>
+  <circle class="blip"   cx="205" cy="95"  r="4" style="animation-delay:.5s"/>
+  <circle class="blip p" cx="110" cy="70"  r="4" style="animation-delay:1.4s"/>
+  <circle class="blip"   cx="95"  cy="170" r="4" style="animation-delay:2.4s"/>
+  <circle class="blip p" cx="190" cy="185" r="4" style="animation-delay:3.3s"/>
+  <circle cx="150" cy="130" r="5" fill="#00FF99" filter="url(#glow)"/>
+
+  <!-- Panel -->
+  <rect x="300" y="40" width="570" height="180" rx="12" fill="#0b0f14" stroke="#1f2937"/>
+  <circle class="live" cx="326" cy="64" r="6" fill="#00FF99" filter="url(#glow)"/>
+  <text x="342" y="69" class="label" fill="#00FF99">LIVE · COMMIT STREAM</text>
+  <text x="850" y="69" class="label" fill="#6366F1" text-anchor="end">main ⎇</text>
+
+  <!-- Heartbeat line -->
+  <g clip-path="url(#panel)">
+    <g class="track">
+      <path d="M300 120 h40 l10 -22 l12 40 l10 -30 l8 12 h60 l10 -26 l12 44 l10 -32 l8 14 h60 l10 -22 l12 40 l10 -30 l8 12 h60 l10 -26 l12 44 l10 -32 l8 14 h60 l10 -22 l12 40 l10 -30 l8 12 h60 l10 -26 l12 44 l10 -32 l8 14 h60"
+            fill="none" stroke="url(#line)" stroke-width="2.5" filter="url(#glow)"/>
+    </g>
+  </g>
+
+  <!-- Commit rows (cycle) -->
+  <g class="mono">
+    <g class="row">
+      <text x="326" y="190" fill="#8B5CF6">●</text>
+      <text x="346" y="190" fill="#e6edf3">feat: ship dashboard updates</text>
+      <text x="850" y="190" fill="#6b7280" text-anchor="end">just now</text>
+    </g>
+    <g class="row r2">
+      <text x="326" y="190" fill="#00FF99">●</text>
+      <text x="346" y="190" fill="#e6edf3">fix: smoother live refresh</text>
+      <text x="850" y="190" fill="#6b7280" text-anchor="end">just now</text>
+    </g>
+    <g class="row r3">
+      <text x="326" y="190" fill="#6366F1">●</text>
+      <text x="346" y="190" fill="#e6edf3">merge: pull request → main</text>
+      <text x="850" y="190" fill="#6b7280" text-anchor="end">just now</text>
+    </g>
+  </g>
+</svg>

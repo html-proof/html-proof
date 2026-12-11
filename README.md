@@ -27,14 +27,14 @@
 
 <!-- Updated automatically every 30 minutes by .github/workflows/recent-activity.yml -->
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#11](https://github.com/html-proof/resonance/pull/11) in [html-proof/resonance](https://github.com/html-proof/resonance)
-2. 🎉 Merged PR [#10](https://github.com/html-proof/resonance/pull/10) in [html-proof/resonance](https://github.com/html-proof/resonance)
-3. 💪 Opened PR [#11](https://github.com/html-proof/resonance/pull/11) in [html-proof/resonance](https://github.com/html-proof/resonance)
-4. 💪 Opened PR [#10](https://github.com/html-proof/resonance/pull/10) in [html-proof/resonance](https://github.com/html-proof/resonance)
-5. 🎉 Merged PR [#9](https://github.com/html-proof/resonance/pull/9) in [html-proof/resonance](https://github.com/html-proof/resonance)
-6. 💪 Opened PR [#9](https://github.com/html-proof/resonance/pull/9) in [html-proof/resonance](https://github.com/html-proof/resonance)
-7. 🎉 Merged PR [#2](https://github.com/html-proof/resonance/pull/2) in [html-proof/resonance](https://github.com/html-proof/resonance)
-8. 🎉 Merged PR [#498](https://github.com/html-proof/pixmagic-projects/pull/498) in [html-proof/pixmagic-projects](https://github.com/html-proof/pixmagic-projects)
+1. 🎉 Merged PR [#12](https://github.com/html-proof/resonance/pull/12) in [html-proof/resonance](https://github.com/html-proof/resonance)
+2. 💪 Opened PR [#12](https://github.com/html-proof/resonance/pull/12) in [html-proof/resonance](https://github.com/html-proof/resonance)
+3. 🎉 Merged PR [#11](https://github.com/html-proof/resonance/pull/11) in [html-proof/resonance](https://github.com/html-proof/resonance)
+4. 🎉 Merged PR [#10](https://github.com/html-proof/resonance/pull/10) in [html-proof/resonance](https://github.com/html-proof/resonance)
+5. 💪 Opened PR [#11](https://github.com/html-proof/resonance/pull/11) in [html-proof/resonance](https://github.com/html-proof/resonance)
+6. 💪 Opened PR [#10](https://github.com/html-proof/resonance/pull/10) in [html-proof/resonance](https://github.com/html-proof/resonance)
+7. 🎉 Merged PR [#9](https://github.com/html-proof/resonance/pull/9) in [html-proof/resonance](https://github.com/html-proof/resonance)
+8. 💪 Opened PR [#9](https://github.com/html-proof/resonance/pull/9) in [html-proof/resonance](https://github.com/html-proof/resonance)
 <!--END_SECTION:activity-->
 
 ---

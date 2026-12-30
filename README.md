@@ -27,14 +27,14 @@
 
 <!-- Updated automatically every 30 minutes by .github/workflows/recent-activity.yml -->
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#12](https://github.com/html-proof/resonance/pull/12) in [html-proof/resonance](https://github.com/html-proof/resonance)
-2. 💪 Opened PR [#12](https://github.com/html-proof/resonance/pull/12) in [html-proof/resonance](https://github.com/html-proof/resonance)
-3. 🎉 Merged PR [#11](https://github.com/html-proof/resonance/pull/11) in [html-proof/resonance](https://github.com/html-proof/resonance)
-4. 🎉 Merged PR [#10](https://github.com/html-proof/resonance/pull/10) in [html-proof/resonance](https://github.com/html-proof/resonance)
-5. 💪 Opened PR [#11](https://github.com/html-proof/resonance/pull/11) in [html-proof/resonance](https://github.com/html-proof/resonance)
-6. 💪 Opened PR [#10](https://github.com/html-proof/resonance/pull/10) in [html-proof/resonance](https://github.com/html-proof/resonance)
-7. 🎉 Merged PR [#9](https://github.com/html-proof/resonance/pull/9) in [html-proof/resonance](https://github.com/html-proof/resonance)
-8. 💪 Opened PR [#9](https://github.com/html-proof/resonance/pull/9) in [html-proof/resonance](https://github.com/html-proof/resonance)
+1. ❌ Closed PR [#5](https://github.com/html-proof/psychic-octo-adventure/pull/5) in [html-proof/psychic-octo-adventure](https://github.com/html-proof/psychic-octo-adventure)
+2. 🗣 Commented on [#5](https://github.com/html-proof/psychic-octo-adventure/pull/5#issuecomment-8228302974) in [html-proof/psychic-octo-adventure](https://github.com/html-proof/psychic-octo-adventure)
+3. ❌ Closed PR [#4](https://github.com/html-proof/psychic-octo-adventure/pull/4) in [html-proof/psychic-octo-adventure](https://github.com/html-proof/psychic-octo-adventure)
+4. 🗣 Commented on [#4](https://github.com/html-proof/psychic-octo-adventure/pull/4#issuecomment-8228301903) in [html-proof/psychic-octo-adventure](https://github.com/html-proof/psychic-octo-adventure)
+5. ❌ Closed PR [#3](https://github.com/html-proof/psychic-octo-adventure/pull/3) in [html-proof/psychic-octo-adventure](https://github.com/html-proof/psychic-octo-adventure)
+6. 🗣 Commented on [#3](https://github.com/html-proof/psychic-octo-adventure/pull/3#issuecomment-8228299074) in [html-proof/psychic-octo-adventure](https://github.com/html-proof/psychic-octo-adventure)
+7. ❌ Closed PR [#2](https://github.com/html-proof/psychic-octo-adventure/pull/2) in [html-proof/psychic-octo-adventure](https://github.com/html-proof/psychic-octo-adventure)
+8. 🗣 Commented on [#2](https://github.com/html-proof/psychic-octo-adventure/pull/2#issuecomment-8228297918) in [html-proof/psychic-octo-adventure](https://github.com/html-proof/psychic-octo-adventure)
 <!--END_SECTION:activity-->
 
 ---
